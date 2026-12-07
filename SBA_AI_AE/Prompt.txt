@@ -1,0 +1,11 @@
+Use AI to turn the retail sales dataset into a concise management dashboard with KPI cards, charts, observations, and recommendations. 
+Please review the sales data below and create a useful dashboard for a retail manager. Show the important numbers, make some charts, explain the main trends, and give recommendations. The data covers sales by month, region, and category. Please make it clear and professional.
+
+
+Why it needed refinement
+
+It does not define which KPIs to calculate or how to calculate return rate.
+It does not specify chart types, dashboard layout, or editable output format.
+It does not require totals and rankings to be reconciled to source data.
+It does not separate data-supported observations from unsupported explanations.
+It does not ask the AI to preserve original records or show calculation checks.

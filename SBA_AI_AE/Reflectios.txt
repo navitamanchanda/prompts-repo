@@ -1,0 +1,25 @@
+What I did
+
+I used AI to turn a fictional retail sales dataset (108 records covering 2025) into an Excel dashboard. The goal was to work more efficiently while checking that the numbers, visuals, and business observations were reliable.
+
+How the four files fit together
+
+1. Prompt — The original instructions I gave AI, including the task, dataset context, requested KPIs, charts, and deliverable.
+
+2. Raw AI Output — The first response, kept unedited so the initial result and its weaknesses are visible.
+
+3. Edited AI Output — The improved Excel workbook created after I reviewed the first response and used a revised prompt with clearer requirements, calculation definitions, and accuracy guardrails.
+
+4. Reflection — This summary of the process, the human checks I performed, and what I learned.
+
+What I changed after reviewing the first response
+
+The first response had inaccurate figures and rankings, plus an unsupported explanation for sales growth. I revised my prompt to require source-based calculations, suitable charts, validation checks, and no invented explanations.
+
+Human validation and final result
+
+I checked the totals and rankings against the source data. The final Excel workbook includes KPI cards, charts, source data, and validation checks.
+
+Efficiency, reliability, and learning
+
+AI helped speed up the first draft, but I still needed to review, correct, and verify its work. My takeaway: use AI to work faster, but remain responsible for accuracy.

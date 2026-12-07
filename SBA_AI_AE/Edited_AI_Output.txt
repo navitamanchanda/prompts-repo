@@ -1,0 +1,17 @@
+Revised prompt 
+
+Act as a business intelligence analyst preparing an executive sales dashboard for a retail operations manager. Use only the fictional 108-row dataset provided; do not invent data or business explanations.
+
+Create an editable Excel workbook with two sheets: Dashboard and Source Data. Preserve all source records unchanged. On the Dashboard show KPI cards for Total Revenue, Total Orders, Total Units Sold, and Overall Return Rate. Define Overall Return Rate as total Returns divided by total Units Sold. Format currency, counts, and percentages appropriately.
+
+Include four visuals: (1) monthly revenue line chart in chronological order; (2) revenue by product category bar chart; (3) revenue by region bar chart; (4) return rate by category, calculated as category returns divided by category units sold. Add clear titles and axis labels. Include concise insights for highest/lowest month, top category, top region, and one practical recommendation.
+
+Validate that dashboard totals reconcile to the source data and that monthly, category, and region revenue summaries add to total revenue. Calculate rates from summed numerators and denominators, not averages of row percentages. Do not claim causation or invent explanations. State limitations where the data does not support a conclusion. Return the completed workbook and a brief description of checks.
+
+What improved
+
+Defines audience, workbook format, KPIs, and formula for return rate.
+Specifies four visuals and their comparison dimensions.
+Requires source-data preservation and reconciliation checks.
+Prevents misleading averages and unsupported causal claims.
+Requires concise, evidence-based management insights.
